@@ -1,0 +1,22 @@
+{
+  "doc_1": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France.",
+  "doc_2": "Paris is the capital and most populous city of France, with an estimated population of 2,148,271 residents as of 2020.",
+  "doc_3": "The Louvre, or the Louvre Museum, is the world's largest art museum and a historic monument in Paris, France.",
+  "doc_4": "The Colosseum is an oval amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum.",
+  "doc_5": "Rome is the capital city of Italy. It is also the country's most populated comune.",
+  "doc_6": "The Statue of Liberty is a colossal neoclassical sculpture on Liberty Island in New York Harbor in New York City, in the United States.",
+  "doc_7": "New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean.",
+  "doc_8": "The Golden Gate Bridge is a suspension bridge spanning the Golden Gate, the one-mile-wide strait connecting San Francisco Bay and the Pacific Ocean.",
+  "doc_9": "San Francisco is a cultural, commercial, and financial center in Northern California.",
+  "doc_10": "BERT, which stands for Bidirectional Encoder Representations from Transformers, is a language model based on the transformer architecture.",
+  "doc_11": "A transformer is a deep learning model that adopts the mechanism of self-attention, differentially weighting the significance of each part of the input data.",
+  "doc_12": "Contrastive learning is a machine learning technique used to learn the general features of a dataset without labels by teaching the model which data points are similar or different.",
+  "doc_13": "The InfoNCE loss function is a type of contrastive loss used in self-supervised learning.",
+  "doc_14": "Python is an interpreted, high-level and general-purpose programming language.",
+  "doc_15": "PyTorch is an open-source machine learning library based on the Torch library, used for applications such as computer vision and natural language processing.",
+  "doc_16": "A two-tower model is a neural network architecture used in recommendation systems and retrieval tasks.",
+  "doc_17": "The main component of the sun is hydrogen.",
+  "doc_18": "The capital of Japan is Tokyo, which is also the most populous metropolis in the world.",
+  "doc_g_1": "This is a generic document used for random sampling.",
+  "doc_g_2": "Another unrelated piece of text to serve as a negative example."
+}

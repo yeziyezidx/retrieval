@@ -1,0 +1,81 @@
+[
+  {
+    "query": "What is the most famous landmark in Paris?",
+    "positive_doc_id": "doc_1",
+    "hard_negative_doc_ids": [
+      "doc_3",
+      "doc_10"
+    ]
+  },
+  {
+    "query": "What is the capital of Italy?",
+    "positive_doc_id": "doc_5",
+    "hard_negative_doc_ids": [
+      "doc_4",
+      "doc_12"
+    ]
+  },
+  {
+    "query": "Tell me about the big statue in New York.",
+    "positive_doc_id": "doc_6",
+    "hard_negative_doc_ids": [
+      "doc_7",
+      "doc_15"
+    ]
+  },
+  {
+    "query": "What is the famous bridge in San Francisco?",
+    "positive_doc_id": "doc_8",
+    "hard_negative_doc_ids": [
+      "doc_9",
+      "doc_1"
+    ]
+  },
+  {
+    "query": "What does BERT stand for?",
+    "positive_doc_id": "doc_10",
+    "hard_negative_doc_ids": [
+      "doc_11",
+      "doc_5"
+    ]
+  },
+  {
+    "query": "How does contrastive learning work?",
+    "positive_doc_id": "doc_12",
+    "hard_negative_doc_ids": [
+      "doc_13",
+      "doc_6"
+    ]
+  },
+  {
+    "query": "What is PyTorch?",
+    "positive_doc_id": "doc_15",
+    "hard_negative_doc_ids": [
+      "doc_14",
+      "doc_2"
+    ]
+  },
+  {
+    "query": "Explain two-tower models.",
+    "positive_doc_id": "doc_16",
+    "hard_negative_doc_ids": [
+      "doc_10",
+      "doc_13"
+    ]
+  },
+  {
+    "query": "What is the sun made of?",
+    "positive_doc_id": "doc_17",
+    "hard_negative_doc_ids": [
+      "doc_18",
+      "doc_4"
+    ]
+  },
+  {
+    "query": "What is the capital of France?",
+    "positive_doc_id": "doc_2",
+    "hard_negative_doc_ids": [
+      "doc_5"
+    ]
+  }
+]
